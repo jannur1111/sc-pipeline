@@ -1,5 +1,6 @@
 .env
 __pycache__/
-.venv/
+.venv310/
 target/
 dbt_packages/
+*csv
