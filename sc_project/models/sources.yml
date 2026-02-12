@@ -1,0 +1,39 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: SC_PROJECT
+    schema: bronze
+    tables:
+      - name: source_deliveries_actual
+        description: "Raakadata jakelutoimitukset"
+        columns:
+          - name: delivery_id
+            description: "PK jakelutoimituksille"
+            data_tests:
+              - unique
+              - not_null
+      - name: source_organization
+        description: "Raakadata organisaatiotiedot"
+        columns:
+          - name: organization_id
+            description: "PK organisaatiotiedoille"
+            data_tests:
+              - unique
+              - not_null
+      - name: source_stores
+        description: "Raakadata kaupat"
+        columns:
+          - name: store_id
+            description: "PK kauppojen tiedoille"
+            data_tests:
+              - unique
+              - not_null
+      - name: source_equipment
+        description: "Raakadata kalustotiedot"
+        columns:
+          - name: equipment_id
+            description: "PK kalustotiedoille"
+            data_tests:
+              - unique
+              - not_null
