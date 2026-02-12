@@ -39,12 +39,12 @@ Demo noudattaa modernia ELT- ja medallion-arkkitehtuuria:
 ---
 
 ## Projektin rakenne
-
+```
 .
 ├── docs/                   # Screenshotit: PowerBI dashboard, Snowflake
 ├── data/
 │   ├── source_data_gen.py  # Generoidaan python scriptillä haluttu lähdedata .csv tiedostoihin
-│   |── snowflake_load.py   # Lähdedatan lataus Snowflakeen, yhdistetään Snowflakeen, ladataan .csv tiedostot Snowflaken pronssitauluihin
+│   ├── snowflake_load.py   # Lähdedatan lataus Snowflakeen, yhdistetään Snowflakeen, ladataan .csv tiedostot Snowflaken pronssitauluihin
 │   └── .csv tiedostot      # Demossa käytetty lähdedata (generoitu)
 ├── dbt/
 │   ├── models/
@@ -53,3 +53,4 @@ Demo noudattaa modernia ELT- ja medallion-arkkitehtuuria:
 │   │   └── gold/           # Raportointivalmiit faktat ja dimensiot kultatasolle
 │   └── schema.yml          # Dokumentaatiota ja dbt-testit
 └── README.md
+```
